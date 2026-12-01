@@ -26,10 +26,14 @@ def test_manifest_counts():
 
 
 def test_no_train_test_accession_overlap():
-    train = {r["id"] for r in rows("train_s1_single")}
-    for name in ("val_s2", "brenda_trembl", "care_ood30",
-                 "care_30_50", "care_price", "care_promiscuous"):
+    # Use tracked splits so the test runs in CI; the full S1 table is ignored.
+    train = {r["id"] for r in rows("train_5k")}
+    for name in ("val_5k", "care_ood30", "care_30_50", "care_price",
+                 "care_promiscuous"):
         assert not (train & {r["id"] for r in rows(name)}), name
+    for name in ("val_s2", "brenda_trembl"):
+        if (DATA / "splits" / f"{name}.tsv").exists():
+            assert not (train & {r["id"] for r in rows(name)}), name
 
 
 def test_ec4_shape():
