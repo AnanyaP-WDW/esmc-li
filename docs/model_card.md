@@ -144,7 +144,7 @@ and ranking candidates for downstream analysis.
 @software{pathak2026esmcli,
   author  = {Pathak, Ananya},
   title   = {ESMC-LI: Fast Local Protein Retrieval with ESM-C Residue Embeddings and Late Interaction},
-  version = {1.0.1},
+  version = {1.0.2},
   year    = {2026},
   url     = {https://github.com/AnanyaP-WDW/esmc-li}
 }
