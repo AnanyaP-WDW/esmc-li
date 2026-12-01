@@ -1,4 +1,4 @@
-__version__ = "1.0.1"
+__version__ = "1.0.2"
 
 from esmc_li.protein_index import ProteinIndex  # noqa: E402,F401
 

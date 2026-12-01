@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.2 — 2026-12-01
+
+- Added the EC retrieval/evidence pipeline and the 20K `annotate` CLI under
+  `scripts/ec_*.py`; no public API changes.
+- Added EC data, decoy, evaluation, overfit, suffix, and annotation tests.
+- README: experimental EC annotation section.
+
 ## 1.0.1 — 2026-11-10
 
 - Polished README with white-background charts and retrieval, ProtoCol, and
